@@ -1,0 +1,57 @@
+Starting YouTube-DL GUI...
+Access the GUI at: http://localhost:12000
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:12000
+ * Running on http://10.2.3.143:12000
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [02/Sep/2025 07:00:38] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [02/Sep/2025 07:00:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [02/Sep/2025 07:00:42] "GET /socket.io/?EIO=4&transport=polling&t=Pa9Ebas HTTP/1.1" 200 -
+127.0.0.1 - - [02/Sep/2025 07:00:42] "POST /socket.io/?EIO=4&transport=polling&t=Pa9EbbC&sid=7OZEYKpaj91DWESQAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [02/Sep/2025 07:00:42] "GET /socket.io/?EIO=4&transport=polling&t=Pa9EbbE&sid=7OZEYKpaj91DWESQAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [02/Sep/2025 07:00:42] "GET /api/downloads HTTP/1.1" 200 -
+127.0.0.1 - - [02/Sep/2025 07:00:42] "GET /api/history HTTP/1.1" 200 -
+127.0.0.1 - - [02/Sep/2025 07:00:42] "GET /socket.io/?EIO=4&transport=polling&t=Pa9EbbJ&sid=7OZEYKpaj91DWESQAAAA HTTP/1.1" 200 -
+ERROR: Sign in to confirm you’re not a bot
+This helps protect our community. Learn more
+127.0.0.1 - - [02/Sep/2025 07:00:53] "[35m[1mPOST /api/info HTTP/1.1[0m" 500 -
+127.0.0.1 - - [02/Sep/2025 07:01:07] "GET /api/history HTTP/1.1" 200 -
+ERROR: Sign in to confirm you’re not a bot
+This helps protect our community. Learn more
+127.0.0.1 - - [02/Sep/2025 07:02:07] "[35m[1mPOST /api/info HTTP/1.1[0m" 500 -
+ERROR: Sign in to confirm you’re not a bot
+This helps protect our community. Learn more
+127.0.0.1 - - [02/Sep/2025 07:02:23] "[35m[1mPOST /api/info HTTP/1.1[0m" 500 -
+ERROR: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: 'Not Found'>); please report this issue on https://github.com/ytdl-org/youtube-dl/issues , using the appropriate issue template. Make sure you are using the latest version; see  https://github.com/ytdl-org/youtube-dl/#user-content-installation  on how to update. Be sure to call youtube-dl with the --verbose option and include the complete output.
+127.0.0.1 - - [02/Sep/2025 07:02:42] "[35m[1mPOST /api/info HTTP/1.1[0m" 500 -
+127.0.0.1 - - [02/Sep/2025 07:02:49] "POST /api/download HTTP/1.1" 200 -
+[vimeo] 148751763: Downloading webpage
+Client connected
+[vimeo] 148751763: Downloading JSON metadata
+[vimeo] 148751763: Downloading JSON metadata
+ERROR: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: 'Not Found'>); please report this issue on https://github.com/ytdl-org/youtube-dl/issues , using the appropriate issue template. Make sure you are using the latest version; see  https://github.com/ytdl-org/youtube-dl/#user-content-installation  on how to update. Be sure to call youtube-dl with the --verbose option and include the complete output.
+127.0.0.1 - - [02/Sep/2025 07:02:53] "GET /api/history HTTP/1.1" 200 -
+ERROR: Sign in to confirm you’re not a bot
+This helps protect our community. Learn more
+127.0.0.1 - - [02/Sep/2025 07:03:09] "[35m[1mPOST /api/info HTTP/1.1[0m" 500 -
+ERROR: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: 'Not Found'>); please report this issue on https://github.com/ytdl-org/youtube-dl/issues , using the appropriate issue template. Make sure you are using the latest version; see  https://github.com/ytdl-org/youtube-dl/#user-content-installation  on how to update. Be sure to call youtube-dl with the --verbose option and include the complete output.
+127.0.0.1 - - [02/Sep/2025 07:03:29] "[35m[1mPOST /api/info HTTP/1.1[0m" 500 -
+ERROR: Sign in to confirm you’re not a bot
+This helps protect our community. Learn more
+127.0.0.1 - - [02/Sep/2025 07:03:36] "[35m[1mPOST /api/info HTTP/1.1[0m" 500 -
+127.0.0.1 - - [02/Sep/2025 07:03:52] "POST /api/download HTTP/1.1" 200 -
+[youtube] dQw4w9WgXcQ: Downloading webpage
+WARNING: [youtube] unable to extract player URL; please report this issue on https://github.com/ytdl-org/youtube-dl/issues , using the appropriate issue template. Make sure you are using the latest version; see  https://github.com/ytdl-org/youtube-dl/#user-content-installation  on how to update. Be sure to call youtube-dl with the --verbose option and include the complete output.
+WARNING: [youtube] Cannot extract signature timestamp without player url
+[youtube] dQw4w9WgXcQ: Downloading TVHTML5 API JSON
+WARNING: [youtube] unable to extract player URL; please report this issue on https://github.com/ytdl-org/youtube-dl/issues , using the appropriate issue template. Make sure you are using the latest version; see  https://github.com/ytdl-org/youtube-dl/#user-content-installation  on how to update. Be sure to call youtube-dl with the --verbose option and include the complete output.
+ERROR: Sign in to confirm you’re not a bot
+This helps protect our community. Learn more
+127.0.0.1 - - [02/Sep/2025 07:03:56] "GET /api/history HTTP/1.1" 200 -
+127.0.0.1 - - [02/Sep/2025 07:04:02] "GET /api/history HTTP/1.1" 200 -
+ERROR: Sign in to confirm you’re not a bot
+This helps protect our community. Learn more
+127.0.0.1 - - [02/Sep/2025 07:05:58] "[35m[1mPOST /api/info HTTP/1.1[0m" 500 -
